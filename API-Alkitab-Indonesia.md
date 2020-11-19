@@ -1,6 +1,8 @@
 # API Alkitab Indonesia
 
 ![GitHub Workflow Status](https://img.shields.io/github/workflow/status/erwindosianipar/api-alkitab/Build%20Application)
+![Travis (.com)](https://img.shields.io/travis/com/erwindosianipar/api-alkitab)
+[![codecov](https://codecov.io/gh/erwindosianipar/api-alkitab/branch/master/graph/badge.svg?token=N04FFE5MUG)](https://codecov.io/gh/erwindosianipar/api-alkitab)
 ![Github Heroku deployed](https://heroku-badge.herokuapp.com/?app=api-alkitab&style=flat&svg=1)
 ![GitHub](https://img.shields.io/github/license/erwindosianipar/api-alkitab)
 ![GitHub go.mod Go version](https://img.shields.io/github/go-mod/go-version/erwindosianipar/api-alkitab)
@@ -8,6 +10,7 @@
 ![GitHub forks](https://img.shields.io/github/forks/erwindosianipar/api-alkitab)
 ![GitHub last commit](https://img.shields.io/github/last-commit/erwindosianipar/api-alkitab)
 ![Uptime Robot ratio (7 days)](https://img.shields.io/uptimerobot/ratio/7/m786403864-a6328db4aa0b4270dadbe851)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Ferwindosianipar%2Fapi-alkitab.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Ferwindosianipar%2Fapi-alkitab?ref=badge_shield)
 
 ## Demo: [https://api-alkitab.herokuapp.com](https://api-alkitab.herokuapp.com)
 
