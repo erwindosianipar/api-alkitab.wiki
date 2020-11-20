@@ -19,9 +19,15 @@
 - API success message
 - API success code
 
-## v2.0.1
+## v2.1.0
 
 ### Feature
 
 - View passage in multi-language
 - Language (TB, BIS, NET)
+
+## v2.1.1
+
+### Bug fixing
+
+- Handle cross-origin resource sharing middleware utils
