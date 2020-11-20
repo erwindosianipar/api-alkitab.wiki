@@ -1,11 +1,17 @@
 # Release Changelog
 
-## v1.0.0
+## v2.1.1
+
+### Bug fixing
+
+- Handle cross-origin resource sharing middleware utils
+
+## v2.1.0
 
 ### Feature
 
-- View passage and chapter
-- View passage, chapter, and verse
+- View passage in multi-language
+- Language (TB, BIS, NET)
 
 ## v2.0.0
 
@@ -19,15 +25,9 @@
 - API success message
 - API success code
 
-## v2.1.0
+## v1.0.0
 
 ### Feature
 
-- View passage in multi-language
-- Language (TB, BIS, NET)
-
-## v2.1.1
-
-### Bug fixing
-
-- Handle cross-origin resource sharing middleware utils
+- View passage and chapter
+- View passage, chapter, and verse
