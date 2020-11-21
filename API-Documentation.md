@@ -20,7 +20,44 @@ API Alkitab Indonesia adalah sebuah *third-party backend* Alkitab yang sumber ba
 
 ## Dokumentasi
 
-Versi saat (**v2.0.0**) masih mempunyai dua fitur utama untuk menampilkan ayat dan pasal Alkitab.
+Versi saat (**v2.2.0**) telah memiliki tiga fitur utama untuk menampilkan list pasal, ayat, dan pasal Alkitab.
+
+### Passage List
+
+Untuk menampilkan passage list perjanjian lama dan baru
+
+#### Base URL
+
+Version | URL
+-- | --
+v2 | [https://api-alkitab.herokuapp.com/v2/passage/list](https://api-alkitab.herokuapp.com/v2/passage/list)
+
+#### Example
+
+Version | Method | URL
+-- | -- | --
+v2 | GET | [https://api-alkitab.herokuapp.com/v2/passage/list](https://api-alkitab.herokuapp.com/v2/passage/list)
+
+#### Response
+
+```json
+{
+    "passage_list": [
+        {
+            "book_number": 1,
+            "abbreviation": "Kej",
+            "passage": "Kejadian",
+            "total_verse": 50
+        },
+        {
+            "book_number": 2,
+            "abbreviation": "Kel",
+            "passage": "Keluaran",
+            "total_verse": 40
+        }
+    ]
+}
+```
 
 ### Passage and Chapter
 
